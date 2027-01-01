@@ -4,6 +4,6 @@ Enhanced show notes for TWiST podcast episodes: transcript in, timestamped markd
 
 Built to win Jason Calacanis's $1,000 bounty, announced on TWiST E2274 (April 10, 2026). Deadline May 1, 2026.
 
-**Status:** work in progress. v0 ships the isolated `entity_verifier` component — the critical path for link accuracy. Downstream assembly (council, markdown renderer, OpenClaw skill wiring) follows in later versions.
+**Status** — Proposal. The planned first release covers `entity_verifier` for checking links. This repository currently contains the project brief and license.
 
 License: MIT.
